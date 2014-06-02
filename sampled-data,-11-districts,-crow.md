@@ -1,4 +1,4 @@
-Here's the first result i've produced.  The data is sampled 1/100 for performance reasons.  There are 11 districts.  Cost function used is distance function to the cluster point.
+Here's the first result i've produced.  The data is sampled 1/100 for performance reasons.  There are 11 districts.  Cost function used is distance function to the cluster point.  8 iterations of k-means were used.
 
 ![sampled, 11 districts, crow](https://farm3.staticflickr.com/2919/14324139132_4ac91986be_o.png)
 
