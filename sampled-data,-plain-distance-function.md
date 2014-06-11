@@ -7,4 +7,4 @@ The districts look "shrink-wrapped" because i used sampling and the concave hull
 I've learned a few things from these results.
 
 1. Using normal distance function in the k-mean function doesn't make sense, when it produces a cluster that crosses the Chesapeake Bay.
-2. 11 districts isn't right, because it splits Richmond into 2.
+2. This obviously needs refinement, because it splits Richmond into 2 parts.
