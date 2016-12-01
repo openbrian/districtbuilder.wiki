@@ -9,3 +9,5 @@ http://www.newsleader.com/story/opinion/editorials/2015/05/12/stronger-virginia-
 http://www.redistrictingthenation.com/whatis-compactness.aspx
 
 http://rangevoting.org/
+
+http://www.wral.com/federal-court-orders-new-nc-legislative-elections-in-2017/16289906/
