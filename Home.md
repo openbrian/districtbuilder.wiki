@@ -13,3 +13,5 @@ http://rangevoting.org/
 http://www.wral.com/federal-court-orders-new-nc-legislative-elections-in-2017/16289906/
 
 https://www.washingtonpost.com/local/md-politics/everyone-in-md-says-they-want-redistricting-reform-heres-why-it-wont-happen/2017/05/27/794893cc-3fbf-11e7-9869-bac8b446820a_story.html
+
+https://en.wikipedia.org/wiki/Cooper_v._Harris
