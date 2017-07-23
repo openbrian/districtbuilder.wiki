@@ -19,3 +19,5 @@ https://en.wikipedia.org/wiki/Cooper_v._Harris
 http://gerrymander.princeton.edu/
 
 http://redistricting.lls.edu/
+
+https://www.thenation.com/article/democrats-must-become-americas-anti-gerrymandering-party/
