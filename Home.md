@@ -23,3 +23,5 @@ http://redistricting.lls.edu/
 https://www.thenation.com/article/democrats-must-become-americas-anti-gerrymandering-party/
 
 http://www.motherjones.com/politics/2017/09/supreme-court-gives-texas-republicans-a-big-boost-in-2018-and-beyond/
+
+https://www.wsj.com/articles/gerrymandering-a-tradition-as-old-as-the-republic-faces-a-reckoning-1506698255
