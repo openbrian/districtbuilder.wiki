@@ -25,3 +25,5 @@ https://www.thenation.com/article/democrats-must-become-americas-anti-gerrymande
 http://www.motherjones.com/politics/2017/09/supreme-court-gives-texas-republicans-a-big-boost-in-2018-and-beyond/
 
 https://www.wsj.com/articles/gerrymandering-a-tradition-as-old-as-the-republic-faces-a-reckoning-1506698255
+
+http://wjla.com/news/local/virginia-supreme-court-to-hear-appeal-in-redistricting-case
